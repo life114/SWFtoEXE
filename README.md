@@ -1,3 +1,5 @@
+<img width="2220" height="1280" alt="eed2a33f3852e7c2748183bbe14b3504" src="https://github.com/user-attachments/assets/45f40c45-838d-4920-8826-3e4334aee562" />
+<img width="2196" height="1280" alt="53cd1f491d783734a3173c9b984bb278" src="https://github.com/user-attachments/assets/1e3a702d-ace4-421e-92fa-804b48d111ad" />
 # SWF 封包器（图形版）
 
 把 Flash 游戏 .swf 打包成单个可双击运行的 EXE。图形界面，零 Python 依赖
